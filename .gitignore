@@ -10,6 +10,12 @@ node_modules/
 # Build outputs
 dist/
 build/
+out/
+.next/
+.nuxt/
+.svelte-kit/
+storybook-static/
+public/build/
 *.tsbuildinfo
 
 # IDE and OS files
@@ -32,7 +38,12 @@ yarn-error.log*
 # Local Cache
 .cache/
 .vite/
+.parcel-cache/
+.turbo/
 .eslintcache
+.tmp/
+tmp/
+temp/
 
 # Project specific
 attached_assets/
