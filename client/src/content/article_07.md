@@ -20,7 +20,7 @@ The experts have documented this – how shame corrodes the very part of us that
 
 My mirror cracked before I had words for it. Three pounds, four ounces in a glass box. No mother's touch. No skin-to-skin. Just machines and the hum of fluorescent lights. My body learned distance before it learned love. It learned that connection happens through barriers. That being seen is dangerous. The feeling that I've always been separate, like I'm looking at life through a glass wall. That's the broken mirror. Not a reflection of who I was – a distortion of who I could have been.
 
-Then came the blanket night. The freeze. The message was reinforced: You are not safe. The world is dangerous. Your needs will get you hurt. Stay small. Stay silent. Don't be seen. By the time I was an adult, the mirror was so cracked that I didn't see a person. I saw a monster. Every freeze response became proof of laziness. Every outburst became proof of anger issues. Every relapse became proof of weakness. Every missed court date became proof of defiance. Every hidden tear became proof of failure.
+Then came the blanket months. The freeze. The message was reinforced: You are not safe. The world is dangerous. Your needs will get you hurt. Stay small. Stay silent. Don't be seen. By the time I was an adult, the mirror was so cracked that I didn't see a person. I saw a monster. Every freeze response became proof of laziness. Every outburst became proof of anger issues. Every relapse became proof of weakness. Every missed court date became proof of defiance. Every hidden tear became proof of failure.
 
 The mirror wasn't showing me reality. It was showing me shame's version of reality.
 

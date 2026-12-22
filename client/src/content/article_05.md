@@ -14,9 +14,9 @@ When someone is shouted at aggressively — especially by armed authority figure
 
 The freeze response is a biological brake. It's not a choice. A judge asks you a question, and your mind goes blank. A cop pulls you over, and you can't find your license. Your body locks. Words disappear. That's not defiance. That's a nervous system doing exactly what it was trained to do.
 
-## The Blanket Night
+## The Blanket Months
 
-I was six years old, huddled under a thin blanket while my mother was beaten in the next room. If I moved, I'd be next, my body whispered. And I didn't move. I froze. My heart pounded like a trapped bird. My muscles locked. My mind went blank.
+I was six years old, for six months to a year huddled under a thin blanket while my mother was beaten in the next room. If I moved, I'd be next, my body whispered. And I didn't move. I froze. My heart pounded like a trapped bird. My muscles locked. My mind went blank.
 
 Decades later, when a judge asked me a question in a courtroom, my body did the same thing. Not because I was defiant. Because my nervous system had learned that stillness equals survival. The brain doesn't distinguish between a violent stepfather and a robed judge. It just recognizes threat and shuts down.
 
