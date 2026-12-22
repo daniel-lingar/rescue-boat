@@ -1,4 +1,4 @@
-# LOCK_CHECKSUMS.txt — The Rescue Boat v1.2.0
+# LOCK_CHECKSUMS.txt — The Rescue Boat v1.3.0
 # Generated: 2026-12-21
 # Algorithm: SHA-256
 # Scope: canonical content/ directory only
@@ -13,7 +13,7 @@ aa39706681e6873996301f01767676ab27103e3a5cfe7489ae008946f6162862  appendix.md
 7076425225bb60f2beecb77fb07953a3a9101c427b4c4a07ab3775a98f209bfb  article_02.md
 04107ee15797a1ee2e9a8b396f4a97307f7e74a8cd795e9868779f0e946f87bc  article_03.md
 bcdfe25be8181ccce8cab8b8bc2b3468003c001e1c4d83e07468d4551c6129ca  article_04.md
-de16812c8149804678bac06e1e8ef19ce0538126baba352c95b8dfb3e1f3c7d8  article_05.md
+988f64f837b3cff722d392722265ff6241271cbb3d5d6f24e627d5ac544304e7  article_05.md
 097e65070c215f058b5ba0b0897c238ea2c33c3e29bab06cc0357bfa6b0660b7  article_06.md
 46890f81b73236d2d6022400e723093a924bb41f5d98c12e1f29fa67537ebc89  article_07.md
 bc345c01e0b9fa85e4196342bd8cee361cf90677b845618df8dbe8048e7c626d  article_08.md

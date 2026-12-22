@@ -1,6 +1,6 @@
 # Translation between the system and trauma
 
-> Missing Piece #5 — Freeze is not defiance. Withdrawal is not weakness. Consequences don't teach — they trigger.
+> Missing Piece #5 — Freeze is not defiance. Withdrawal is not weakness. Consequences aimed at a frozen nervous system often trigger shutdown instead of teaching.
 
 For years, I believed I was the problem. Every missed court date, every failed probation meeting, every time I froze under the weight of authority — they called it defiance. Every time I tried to quit and my hands shook, they called it weakness. Every warrant, every fine, every raised voice — they called it accountability. I called it proof that I was broken.
 
@@ -24,7 +24,7 @@ Decades later, when a judge asked me a question in a courtroom, my body did the 
 
 The tragedy is that the system was built to punish defiance, not to recognize survival. I've sat in courtrooms where attorneys and judges interpreted my silence as disrespect, my blank stare as evasion, my frozen posture as a lack of remorse. They issued warrants. They raised my bail. They called me noncompliant. And every punishment made the freeze worse.
 
-You can't punish someone out of a freeze response. You only make it worse. The more you threaten, the more the nervous system locks up. The more you shame, the more the person disappears.
+Punishment alone can't pull someone out of a freeze response. Aimed at the freeze itself, it usually makes it worse. The more you threaten, the more the nervous system locks up. The more you shame, the more the person disappears.
 
 ## The Shakes — When the System Punishes the Alarm
 
@@ -48,7 +48,7 @@ Every time I missed a court date, it wasn't because I didn't care. It was becaus
 
 Did that make me show up next time? No. It made the freeze worse. Now I wasn't just afraid of the court. I was afraid of the warrant. I was afraid of jail. I was afraid of my own failure. The next court date loomed larger than ever. And my body did what it always did: it locked up.
 
-The experts have shown that the anticipation of punishment activates the same neural circuits as the original threat. For a traumatized nervous system, the threat of jail, fines, or shame isn't a deterrent. It's a trigger. Punishment doesn't "wake up" a traumatized person. It reinforces the very survival responses the system is trying to eliminate.
+The experts have shown that the anticipation of punishment activates the same neural circuits as the original threat. For a traumatized nervous system, the threat of jail, fines, or shame often isn't a deterrent. It lands as a trigger. Punishment doesn't "wake up" a traumatized person. It reinforces the very survival responses the system is trying to eliminate.
 
 ## The Shame Spiral
 
@@ -64,7 +64,7 @@ This is the piece nobody hands you. Not in court. Not in treatment. Not in the f
 
 **If you're the one in the storm:** When you freeze, miss the date, shake in withdrawal, or go blank on the stand — your body is not failing you. It is running old code that once kept you alive. You are not defiant. You are not weak. You are not choosing this. Punishment didn't fail because you didn't care enough. It failed because your nervous system treats consequences like the original threat. The shame that follows is not proof they're right about you. It's proof the translation never happened.
 
-**If you're the one holding the file:** When someone misses court, goes silent, shuts down under your voice, or falls apart in withdrawal — you may be looking at a survival response, not a character problem. The compliance chart says *no-show*. The nervous system says *threat*. Escalation is not education for traumatized wiring. It is confirmation. You can hold someone accountable for harm they caused without punishing the symptom that made showing up impossible.
+**If you're the one holding the file:** When someone misses court, goes silent, shuts down under your voice, or falls apart in withdrawal — you may be looking at a survival response, not a character problem. The compliance chart says *no-show*. The nervous system says *threat*. Escalation by itself is not education for traumatized wiring. It is confirmation. You can hold someone accountable for harm they caused without punishing the symptom that made showing up impossible.
 
 Here is the translation I wish someone had put on every courtroom, clinic, and treatment room wall:
 
@@ -93,7 +93,7 @@ If you're in the system and you want one sentence to carry tomorrow: *Before you
 
 I am not asking the system to stop caring about accountability. I am asking it to stop confusing the symptom with the person. Veterans know this loop. So do survivors of addiction, domestic violence, and every childhood that taught them authority equals danger. The rescue boat isn't the problem. The way we treat people still in the storm is.
 
-When punishment is the only tool, freeze is the only outcome. Translation is the tool that breaks the loop.
+When punishment is the only tool, freeze is the likely outcome. Translation is the tool that breaks the loop.
 
 ## What Helped Me Start Moving Again
 

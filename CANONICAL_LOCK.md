@@ -1,8 +1,8 @@
 # CANONICAL LOCK — The Rescue Boat (Public Edition)
 
 **Status:** LOCKED  
-**Version:** 1.2.0  
-**Locked:** 2026-12-21 (Article 1 updated to Dec 16, 2026 version; Articles 2-10 unchanged from v1.1.2)  
+**Version:** 1.3.0  
+**Locked:** 2026-12-21 (v1.3.0: Article 5 absolute claims softened; on-site reader pages + dual-path homepage; memoir cross-link. Article 1 Dec 16, 2026 version from v1.2.0; other articles unchanged)  
 **Owner:** Daniel Bret Lingar / Capitol Contracts LLC  
 **Repository:** https://github.com/daniel-lingar/rescue-boat  
 **Live site:** https://daniel-lingar.github.io/rescue-boat/
