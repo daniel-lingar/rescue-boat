@@ -1,4 +1,4 @@
-# LOCK_CHECKSUMS.txt — The Rescue Boat v1.4.2
+# LOCK_CHECKSUMS.txt — The Rescue Boat v1.4.3
 # Generated: 2026-12-21
 # Algorithm: SHA-256
 # Scope: canonical content/ directory only

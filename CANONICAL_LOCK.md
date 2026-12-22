@@ -1,9 +1,9 @@
 # CANONICAL LOCK — The Rescue Boat (Public Edition)
 
 **Status:** LOCKED  
-**Version:** 1.4.2  
-**Locked:** 2026-12-21 (v1.4.2: Article 1 full line-by-line pass — personal pull quote, Suboxone sequence-not-cause clarified, court line clarified, ends on the water; homepage blurb matched. v1.4.1: ASAM alcohol withdrawal and benzodiazepine guideline links added under Article 5 withdrawal warning. v1.4.0: focused accuracy and repetition pass — withdrawal safety language in Article 5, appendix/protocols promise removed, factual clashes corrected, universal claims narrowed, repeats given a home, WRH references stripped, Beth renamed June. v1.3.1: blanket period corrected to months in Articles 5 and 7 — six months to a year at age six, never one night. v1.3.0: Article 5 absolute claims softened; on-site reader pages + dual-path homepage; memoir cross-link. Article 1 Dec 16, 2026 version from v1.2.0; other articles unchanged)  
-**Owner:** Daniel Bret Lingar / Capitol Contracts LLC  
+**Version:** 1.4.3  
+**Locked:** 2026-12-21 (v1.4.3: one-sentence description added to homepage hero; no article content changes. v1.4.2: Article 1 full line-by-line pass — personal pull quote, Suboxone sequence-not-cause clarified, court line clarified, ends on the water; homepage blurb matched. v1.4.1: ASAM alcohol withdrawal and benzodiazepine guideline links added under Article 5 withdrawal warning. v1.4.0: focused accuracy and repetition pass — withdrawal safety language in Article 5, appendix/protocols promise removed, factual clashes corrected, universal claims narrowed, repeats given a home, WRH references stripped, Beth renamed June. v1.3.1: blanket period corrected to months in Articles 5 and 7 — six months to a year at age six, never one night. v1.3.0: Article 5 absolute claims softened; on-site reader pages + dual-path homepage; memoir cross-link. Article 1 Dec 16, 2026 version from v1.2.0; other articles unchanged)  
+**Owner:** Daniel Bret Lingar  
 **Repository:** https://github.com/daniel-lingar/rescue-boat  
 **Live site:** https://daniel-lingar.github.io/rescue-boat/
 
