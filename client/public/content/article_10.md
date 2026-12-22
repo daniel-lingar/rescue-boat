@@ -20,7 +20,7 @@ Here's the difference. A straight line says: from broken to fixed. From addicted
 
 Healing isn't linear. It's a spiral. You pass the same wound with better tools.
 
-Experts in trauma recovery describe this as pendulation – moving between activation and resolution, revisiting the same material but from different angles. Not a straight line. A dance. Addiction specialists note that relapse is a chronic, relapsing feature of the condition. That means relapse is not a sign that treatment failed. It's a sign that the condition is persistent – and that recovery requires ongoing adjustment, not a one-time fix. I didn't know the terminology back then. I just knew that every time I fell, I learned something. Not about willpower – about triggers, patterns, what my system needed.
+Some trauma writers call this pendulation — moving between activation and resolution, revisiting the same material from different angles. Whatever the name, the shape matched my life. And hear the boundary plain: a setback not erasing your progress does not make relapse necessary, and it does not make it harmless. Relapse can kill. It has killed people I loved. The spiral is how I measure getting back up; it is not a reason to fall. I didn't know the terminology back then. I just knew that every time I fell, I learned something. Not about willpower – about triggers, patterns, what my system needed.
 
 ## The Loops I Kept Revisiting
 
@@ -40,9 +40,9 @@ Now I know: the relapse means I need to look at a different part of the spiral. 
 
 I didn't learn this from a book. I learned it from falling so many times that I finally noticed I was getting back up faster. The first relapse, I stayed down for months. The second, weeks. The third, days. The fourth, hours. The shame didn't disappear. But it lost some of its power. Because I had evidence. I had been here before – and I got up. I could get up again.
 
-That's the spiral. Not the absence of falls. The shortening of the time between them.
+That's the spiral. Not the absence of falls. The shortening of the time it takes to get back up.
 
-The research supports this. The nervous system learns safety through repeated experiences of connection. The same is true for healing. The nervous system learns resilience through repeated experiences of falling and getting back up. Each repetition strengthens the neural pathways of recovery. I felt that happening, even when I couldn't explain it. Each time I got up, the getting up was a little less impossible.
+I felt that happening, even when I couldn't explain it. Each time I got up, the getting up was a little less impossible. Finding words sooner. Asking for help earlier. Spending less time hiding after a setback. That is what progress looked like in my life — not never falling, but returning faster and hiding less.
 
 ## What I Wish I Had Known
 
@@ -62,9 +62,9 @@ The storm wired us for danger. Healing isn't a straight line – it's a spiral. 
 
 ## Before you turn the page
 
-The following sections contain additional tools and language for supporters and systems — science you can cite, reframes systems skip, and protocols you can hand to a peer worker, family member, or court support staff without forcing anyone to disclose trauma.
+These ten essays are personal public education — language you can discuss, borrow, and argue with. They are not a treatment guide, not staff training, and not a protocol to hand to a peer worker or court employee. If a supporter path needs tools beyond these pages, those tools have to be built and reviewed on their own; this book doesn't promise them.
 
-> The boat was never the enemy. Parts II–IV help you see the storm, name the alarm, and offer other vessels — not by shaming the old one, but by translating what the nervous system is actually doing.
+> The boat was never the enemy. The point is to see the storm, name the alarm, and find other vessels — not by shaming the old one.
 
 ---
 
@@ -80,7 +80,6 @@ CASE STUDY — From the Storm to the Fire
 Scene: CS-20 60 Reflections · CS-28 Ongoing Path
 Teaches: Healing is spiral — setbacks are data, not moral resets
 Memoir: Part III Ch 12 · Part VI Ch 20
-WRH: S23 Pattern Veto · S26 Accountability
 26 Laws: #22 Spiral recovery · #25 Write next chapter
 Field line: "Recovery isn't straight. It's a spiral with better tools."
 Note: Example from author lived experience. Not required disclosure for participants.

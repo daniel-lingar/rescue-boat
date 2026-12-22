@@ -14,11 +14,11 @@ I didn't start out believing I was a monster. I started out as a kid under a bla
 
 I didn't question that voice. It felt like truth. It felt like my own intuition. It had been with me so long, I couldn't remember a time it wasn't there. That's the trap. Shame doesn't feel like shame after a while. It feels like you.
 
-The experts have documented this – how shame corrodes the very part of us that believes we can change. It doesn't just make you feel bad. It makes you believe that feeling bad is your natural state. That the critical voice is your conscience. That the judgment is justified. I lived inside that lie for forty-three years.
+In me, shame corroded the part that believed I could change. It didn't just make me feel bad. It made me believe feeling bad was my natural state, that the critical voice was my conscience, that the judgment was justified. I lived inside that lie most of my life.
 
 ## The Mirror Cracked Early
 
-My mirror cracked before I had words for it. Three pounds, four ounces in a glass box. No mother's touch. No skin-to-skin. Just machines and the hum of fluorescent lights. My body learned distance before it learned love. It learned that connection happens through barriers. That being seen is dangerous. The feeling that I've always been separate, like I'm looking at life through a glass wall. That's the broken mirror. Not a reflection of who I was – a distortion of who I could have been.
+My mirror cracked before I had words for it. Three pounds, four ounces in a glass box. Mom came as often as she could, and my brother reached through the hand holes toward me — and still, most of my first thirty days were machines, wires, and the hum of fluorescent lights, with glass between me and everybody who loved me. My body learned distance before it learned love. It learned that connection happens through barriers. That being seen is dangerous. The feeling that I've always been separate, like I'm looking at life through a glass wall. That's the broken mirror. Not a reflection of who I was – a distortion of who I could have been.
 
 Then came the blanket months. The freeze. The message was reinforced: You are not safe. The world is dangerous. Your needs will get you hurt. Stay small. Stay silent. Don't be seen. By the time I was an adult, the mirror was so cracked that I didn't see a person. I saw a monster. Every freeze response became proof of laziness. Every outburst became proof of anger issues. Every relapse became proof of weakness. Every missed court date became proof of defiance. Every hidden tear became proof of failure.
 
@@ -28,7 +28,7 @@ The mirror wasn't showing me reality. It was showing me shame's version of reali
 
 I spent years believing I was a monster. A broken, toxic, unlovable creature who destroyed everything he touched. That belief drove my behavior. If I was a monster, why try to be good? If I was broken, why try to heal? If I was the problem, why not just disappear?
 
-Then a therapist looked me in the eye and said: "You don't have BPD. You have Complex PTSD. And you've been manipulated." Under all that mess, I didn't have a broken personality. I had a trauma injury. That's when I realized the mirror had been lying. I wasn't a monster. I was a mechanic who never got a manual.
+Then a therapist gave me different language. She did not see borderline personality disorder in me; complex trauma fit the history I had actually lived. Hear what that does and doesn't mean: a BPD diagnosis would not have made me a broken personality either. People with that diagnosis are people, not verdicts. What changed for me was the map — I had been treating a trauma injury like a character flaw. That's when I realized the mirror had been lying. I wasn't a monster. I was a mechanic who never got a manual.
 
 A monster is something wrong with your soul. A mechanic is someone who needs tools. One is shame's lie. The other is the truth. The mirror lies when shame's in the room. It shows you a monster instead of a mechanic.
 
@@ -46,9 +46,9 @@ I didn't fix the broken mirror overnight. But I learned three things that starte
 
 First, I started naming shame when it showed up. Instead of believing the voice, I stepped back and said: "That's shame. That's not the truth. That's just glue." Naming it didn't make it disappear. But it gave me a crack. A sliver of distance between me and the lie.
 
-Second, I looked for evidence. The voice said I was a monster. So I looked at the facts. Had I hurt people? Yes. Did I own it? Yes. Was I trying to repair? Yes. A monster doesn't try to repair. A monster doesn't feel guilt. A monster doesn't write letters of apology to his kids. The evidence didn't match the accusation. Because the accusation was shame, not truth.
+Second, I looked for evidence. The voice said I was a monster. So I looked at the facts. Had I hurt people? Yes. Did I own it? Yes. Was I trying to repair? Yes. Remorse by itself proves nothing about a person, and an apology is words. The evidence that mattered was what I did afterward — whether I kept showing up, kept owning it, kept trying to repair. That record didn't match the accusation. Because the accusation was shame, not truth.
 
-Third, I found a witness. Someone who could see the mirror was cracked. A therapist. A friend. A peer who had been through the same fire. The research is clear on this: shame needs secrecy, silence, and judgment to grow. Empathy is the solvent. When someone looked at me and didn't flinch – when they saw the cracks and stayed – the shame started to lose its grip.
+Third, I found a witness. Someone who could see the mirror was cracked. A therapist. A friend. A peer who had been through the same fire. In my experience, shame grew in secrecy, silence, and judgment. Empathy was the solvent. When someone looked at me and didn't flinch – when they saw the cracks and stayed – the shame started to lose its grip.
 
 ## What I Learned to Whisper
 
@@ -68,7 +68,6 @@ CASE STUDY — From the Storm to the Fire
 Scene: CS-10 Two-Minute Therapy · CS-00b Preface Wiring
 Teaches: Shame distorts the mirror — misdiagnosis becomes identity
 Memoir: Part I Preface · Part II Ch 4
-WRH: S00 Intro · S20 Constructed Self
 26 Laws: #6 Broken mirror · #15 Shame is glue
 Field line: "It's not what's wrong with you. It's what happened to you."
 Note: Example from author lived experience. Not required disclosure for participants.

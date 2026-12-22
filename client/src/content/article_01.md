@@ -2,9 +2,17 @@
 
 > Addiction is survival, not weakness.
 
-For forty-three years, I believed I was an addict. That was the label. That was the verdict. Doctors gave me other labels too – bipolar, depressed, anxiety – and I attached borderline to myself before anyone who knew the whole picture had assessed me – but the one that burned deepest was addict. I believed it because everyone around me believed it. My ex-wife said I chose drugs over my kids. The system said I was noncompliant, self-destructive, unwilling to change. I said it to myself in the dark: You're weak. You're selfish. You'd rather get high than be a father.
+For most of my life, since I was old enough to hear it and believe it, I believed I was an addict. That was the label. That was the verdict. Doctors gave me other labels too – bipolar, depressed, anxiety – and I attached borderline to myself before anyone who knew the whole picture had assessed me – but the one that burned deepest was addict. I believed it because everyone around me believed it. My ex-wife said I chose drugs over my kids. The system said I was noncompliant, self-destructive, unwilling to change. I said it to myself in the dark: You're weak. You're selfish. You'd rather get high than be a father.
 
 Here's what I know now, after digging through the wreckage of my own nervous system. I wasn't choosing drugs over my family. I was choosing not to die, with the only shitty tools I had.
+
+## Why This Book Is Written
+
+I went to see a doctor and I told him about my substance use, because I knew he goes to NA and AA. He asked if I had started going yet. I told him no. I said when I do, I get so nervous about having to speak I can't comprehend what anyone says the whole time I am there. He said I'd be surprised by how many people say that.
+
+That's when I started writing the Rescue Boat.
+
+I couldn't take in a meeting, so I built the thing I needed instead. Written. At my pace. Nobody watching me walk to a podium. If you are like me — if the spoken rooms are closed to you — this is something you can read privately, at your own pace. It is not a replacement for a meeting, and it is not care. It is language you can take in when the spoken rooms are closed to you.
 
 ## The Question Nobody Asks
 
@@ -32,7 +40,7 @@ Later, I wasn't using to escape. I was using to operate. Pills got me through do
 
 > You don't choose addiction. You choose the nearest thing that turns down the volume.
 
-The substance isn't the disease. It's a symptom. A desperate, clumsy, dangerous attempt to regulate a nervous system that never learned what safety felt like. That pattern has names in the research – self-medication, polyvagal theory, the ACE study, see the appendix – but you don't need the footnotes to know it's true. You've lived it. Every time you picked up, every time you used, every time you reached for something to quiet it down – that wasn't weakness. That was your nervous system screaming: "I want to live. I just don't know how anymore."
+For me, the substance wasn't the whole disease. It was also a symptom — a desperate, clumsy, dangerous attempt to regulate a nervous system that never learned what safety felt like. Self-medication is one name for that pattern, not the only explanation for addiction. It is the explanation that fits what I lived. Every time you picked up, every time you used, every time you reached for something to quiet it down – that wasn't weakness. That was your nervous system screaming: "I want to live. I just don't know how anymore."
 
 Does that excuse the damage I caused? No. I hurt my kids. I burned bridges. I own that. But calling addiction a moral failure doesn't help. It just adds shame on top of the fire. And shame makes everything worse.
 
@@ -58,14 +66,6 @@ Court is the same room. Most of the time I am in my room, froze. When I do go, I
 
 My mom and my wife. They are gone, and court is the only place left that counts them.
 
-## Why This Book Is Written
-
-I went to see a doctor and I told him about my substance use, because I knew he goes to NA and AA. He asked if I had started going yet. I told him no. I said when I do, I get so nervous about having to speak I can't comprehend what anyone says the whole time I am there. He said I'd be surprised by how many people say that.
-
-That's when I started writing the Rescue Boat.
-
-I couldn't take in a meeting, so I built the thing I needed instead. Written. At my pace. Nobody watching me walk to a podium. If you are like me — if the spoken rooms are closed to you — this book is the meeting you can actually hear.
-
 ## What I Learned When I Stopped Asking the Wrong Question
 
 For years, I asked: "Why am I so fucked up?" That question is shame-based. It assumes brokenness. It looks for evidence to confirm the guilty verdict.
@@ -89,7 +89,6 @@ CASE STUDY — From the Storm to the Fire
 Scene: CS-01 Glass Box · CS-05 Hydrocodone Dishes · CS-11 I Chose Not to Die
 Teaches: Substances as rescue boat — survival regulation, not moral failure
 Memoir: Part I Ch 1–3 · Part II Ch 4
-WRH: S09 The Loop
 26 Laws: #3 Dangerous shelter · #14 Gas pedal sticks
 Field line: "I wasn't choosing drugs over my family. I was choosing not to die."
 Note: Example from author lived experience. Not required disclosure for participants.

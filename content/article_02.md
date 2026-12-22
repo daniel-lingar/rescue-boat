@@ -12,7 +12,7 @@ Shame doesn't motivate change. It motivates hiding.
 
 Society loves to believe that shaming people works. "Make them feel bad about what they did, and they'll straighten up." "Shame is a useful tool." "Embarrassment breeds responsibility." There's just one problem. That's not how shame actually works – especially for people with trauma histories.
 
-The research is clear on this. Shame is not a catalyst for positive behavior. It's a catalyst for destruction. It corrodes the part of a person that believes they can change. And there's a crucial distinction here that most people miss. Guilt says: "I did something bad." Shame says: "I am bad."
+In my life, shame was not a catalyst for positive behavior. It was a catalyst for destruction. It corrodes the part of a person that believes they can change. And there's a crucial distinction here that most people miss. Guilt says: "I did something bad." Shame says: "I am bad."
 
 Guilt can be productive. It focuses on behavior. It says: "That action hurt someone. I can do better next time." Shame attacks the self. It says: "You are the problem. You are broken. You don't deserve to get better." A person who feels guilty might apologize, repair, and try again. A person who feels shame will disappear. They'll isolate. They'll use. They'll push everyone away – because they believe they are the poison.
 
@@ -32,13 +32,9 @@ I've watched friends die in the shame spiral. They'd try to get clean. They'd mi
 
 The system kept trying. Judges, probation officers, even my own family – they thought if I felt bad enough about my failures, I'd finally change. They were wrong. The shame didn't make me show up. It made me hide. It didn't make me try harder. It made me freeze harder. It didn't make me a better father. It made me believe my kids were better off without me.
 
-## The Mirror Lies
+## What Shame Does to the Evidence
 
-I spent decades looking in a mirror that shame had cracked. And every time I looked, I saw a monster. Not a mechanic. Not a survivor. Not a man who had learned to freeze because freezing kept him alive at six years old. Just a monster.
-
-The mirror lies when shame's in the room. It shows you a monster instead of a mechanic.
-
-That's the trap. Shame doesn't just make you feel bad. It distorts your perception. It convinces you that your symptoms are proof of your worthlessness. Hypervigilance? See, you're paranoid. Freeze? See, you're lazy. Addiction? See, you're weak. Dissociation? See, you don't care. Shame takes every survival response and turns it into evidence against you.
+That's the trap. Shame doesn't just make you feel bad. It distorts your perception. It convinces you that your symptoms are proof of your worthlessness. Hypervigilance? See, you're paranoid. Freeze? See, you're lazy. Addiction? See, you're weak. Dissociation? See, you don't care. Shame takes every survival response and turns it into evidence against you. Article 7 takes up the mirror itself; here the point is the loop.
 
 ## How I Started Breaking the Glue
 
@@ -46,7 +42,7 @@ I didn't get rid of shame overnight. I still haven't. But I learned something th
 
 The worst thing you can do with shame is keep it in the dark. Because shame grows in silence. It multiplies in isolation. The moment you say it out loud – even to yourself, even in a room alone – it loses some of its power. So I started a practice. When the shame hit – the hot wave, the voice that called me worthless – I stopped fighting it. I stopped trying to prove it wrong. I just named it. That's shame. That's not the truth. That's just glue.
 
-I didn't try to banish it. I just separated it from reality. Shame is a feeling. It's not a fact. It doesn't have to run the show. The experts call this self-empathy, and they've shown that shame can't survive when it's met with empathy instead of judgment. But I didn't know the research when I started. I just knew that naming it made it smaller.
+I didn't try to banish it. I just separated it from reality. Shame is a feeling. It's not a fact. It doesn't have to run the show. Some people call this self-empathy. I didn't have a name for it when I started. I just knew that naming it made it smaller, and that being met without judgment made it smaller still.
 
 ## What I Wish the System Understood
 
@@ -65,10 +61,9 @@ The storm wired us for danger. Shame glued the pieces together. But empathy is t
 
 <!--
 CASE STUDY — From the Storm to the Fire
-Scene: CS-09 Closets & Erasure · CS-16 Trinity Spiral
+Scene: CS-09 Closets & Erasure · CS-16 Ex-Wife Spiral
 Teaches: Shame glues survival behavior — hiding is regulation, not character
 Memoir: Part II Ch 4 · Ch 8
-WRH: S07 Disappearing Act · S05 Mask · S09 Loop
 26 Laws: #7 Learned to disappear · #15 Shame is glue
 Field line: "My presence felt like something to hide."
 Note: Example from author lived experience. Not required disclosure for participants.

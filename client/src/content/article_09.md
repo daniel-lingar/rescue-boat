@@ -20,13 +20,13 @@ We love the idea of the fresh start. A new city. A new job. A new relationship. 
 
 I've watched friends do the same thing. Move across the country to escape their addiction. Start a new career to escape their shame. Marry someone new to escape their loneliness. And every time, the old patterns re-emerge. Not because they didn't try. Because the problem was never the place. What I didn't understand yet was that you can't outrun a nervous system. You just give it new terrain.
 
-The research on addiction and trauma has shown that addiction is not a choice but a desperate attempt to solve the problem of unbearable pain. Moving doesn't solve the pain. It just gives you a new place to feel it.
+In my case, using had been a desperate attempt to solve unbearable pain. Moving didn't solve that pain. It gave me a new place to feel it — and, to be fair to North Dakota, some real things too: work I was good at, praise I hadn't heard in years, distance that let me breathe. The move helped in those ways. It just didn't reach the wiring.
 
 ## North Dakota: The Fire Followed
 
 In North Dakota, I worked like five people. Learned every position. Took every extra task. Unloaded trucks. Cleaned fryers. Closed the restaurant at 2 a.m., reeking of grease and exhaustion. My coworkers called me a miracle. My boss gave me raises. From the outside, it looked like I had finally gotten my life together. But inside, I was still on fire. The grief over my mother's death, the guilt over my brother, the shame of my failed marriage – none of it had been processed. It had just been buried under sixteen-hour shifts and frozen tundra.
 
-The work wasn't healing. It was hiding. And eventually, the hiding stopped working. Burnout doesn't announce itself. It creeps in quietly. One morning, I was scheduled for a 5 a.m. shift. I woke to pounding on my apartment window. Sunlight everywhere. It was 9 a.m. Shame hit like a gut punch. I swore it wouldn't happen again. The next morning, it did. The fresh start had failed. Because the fresh start was never the solution. The solution was understanding why I needed to run in the first place.
+The work wasn't healing. It was hiding. And eventually, the hiding stopped working. Burnout doesn't announce itself. It creeps in quietly. One morning, I was scheduled for a 5 a.m. shift. I woke to pounding on my apartment window. Sunlight everywhere. It was 9 a.m. Shame hit like a gut punch. I swore it wouldn't happen again. The next morning, it did. I condemned myself before I learned the truth: my phone alarm volume had somehow been turned down. A simple problem with a setting I could check. That didn't undo the missed shifts, but it mattered. I had been assigning a character defect to something with a volume button. Sometimes you carry an old fear to a new place. Sometimes you need to turn your phone up. A map that can't admit the second one isn't a map, it's a verdict.
 
 ## What's Actually Following You
 
@@ -38,7 +38,7 @@ Our nervous systems are constantly scanning the environment for cues of safety o
 
 ## The Only Thing That Changes
 
-I'm not saying moving never helps. Sometimes a change of environment is necessary – leaving an abusive relationship, getting out of a dangerous neighborhood, finding a place with fewer triggers. But those moves work because they remove external threats. They don't work because they change your internal wiring. The only thing that actually changes the wiring is repetition. Safety practiced over time. Co-regulation experienced again and again. New patterns layered on top of the old ones until the old ones start to weaken.
+I'm not saying moving never helps. Sometimes a change of environment is necessary – leaving an abusive relationship, getting out of a dangerous neighborhood, finding a place with fewer triggers. But those moves work because they remove external threats. They don't work because they change your internal wiring. What changed my wiring, slowly, was repetition. Safety practiced over time. Co-regulation experienced again and again. New patterns layered on top of the old ones until the old ones start to weaken.
 
 The brain is capable of changing throughout life – neuroplasticity is real. But neuroplasticity requires repetition. It requires exposure to new experiences that contradict the old predictions. Moving doesn't do that. Moving just gives you a blank slate to repeat the same patterns on. What does do that is: sitting in a room with a steady person and not running. Using a breath instead of a substance. Naming the freeze instead of hiding from it. Showing up to a session even when every fiber of your body wants to disappear. Those small repetitions – done in the same place, over and over – are what actually change the wiring.
 
@@ -67,7 +67,6 @@ CASE STUDY — From the Storm to the Fire
 Scene: CS-14 North Dakota · CS-19 Echoes and Amplifiers
 Teaches: Geographic escape fails — the nervous system follows the storm
 Memoir: Part II Ch 7 · Part III Ch 11
-WRH: S05 Mask · S02 Blueprint
 26 Laws: #5 Work as war · #8 Scan every room
 Field line: "I kept changing scenery but brought the storm with me."
 Note: Example from author lived experience. Not required disclosure for participants.

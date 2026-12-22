@@ -14,7 +14,7 @@ I fell into this trap over and over. I looked for someone who would understand w
 
 ## What Is Co-Regulation?
 
-Co-regulation is not a fancy therapy term. It's biology. Human beings are wired to calm each other down. A baby's heart rate slows when its mother holds it. A soldier's breathing stabilizes when his buddy gives him a hand on the shoulder. Two people sitting in silence can sync their nervous systems without saying a word. That's co-regulation. Not fixing. Not rescuing. Just being steady enough that someone else can borrow your calm.
+Co-regulation is not a fancy therapy term. It is the plain fact that a steady person beside you can help your body settle. Not fixing. Not rescuing. Not becoming responsible for you. Just staying beside you while you come back to yourself. That distinction — beside you, not in charge of you — is the whole article.
 
 Our nervous systems are designed to connect with others. Safety is not just the absence of threat – it is the presence of connection.
 
@@ -22,7 +22,7 @@ My problem wasn't that I didn't have a savior. It was that I had never learned h
 
 ## The One Who Held Me Without Fixing
 
-There's a moment in my story that I still go back to. After my brother Garrett died, I collapsed on a lawn in Kansas City. I punched the ground. I screamed at God. And then, when I looked up, Beth's mother was watching from the porch swing. She didn't lecture me. She didn't tell me it would be okay. When I looked up, she opened her arms. I collapsed into her, sobbing, snot and tears soaking her shirt. She didn't say a word. She just held me.
+There's a moment in my story that I still go back to. After my brother Garrett died, I collapsed on a lawn in Kansas City. I punched the ground. I screamed at God. And then, when I looked up, June's mother was watching from the porch swing. She didn't lecture me. She didn't tell me it would be okay. When I looked up, she opened her arms. I collapsed into her, sobbing, snot and tears soaking her shirt. She didn't say a word. She just held me.
 
 That's co-regulation. Not advice. Not rescue. Just presence. A steady person who didn't run away from my grief. Who didn't need me to be strong. Who just… stayed. That moment didn't fix me. The grief didn't disappear. But something shifted. My nervous system got a taste of what safety felt like. Someone else's calm, briefly, became my own. That's what I had been missing. Not someone to solve my problems. Someone to sit with me while I solved them myself.
 
@@ -30,7 +30,7 @@ That's co-regulation. Not advice. Not rescue. Just presence. A steady person who
 
 A savior takes your power. A co-regulator holds space for you to find it yourself. A savior offers a temporary solution that requires their continued presence. A co-regulator offers a steady calm that you can eventually internalize. A savior leaves you dependent. A co-regulator helps you build your own regulation. A savior says, "I'll fix you." A co-regulator says, "I'll sit with you while you learn to fix yourself."
 
-The research is clear on this. The nervous system learns safety through repeated experiences of connection. Each time someone stays steady with you, your system learns: This is what safety feels like. I can look for this. Over time, you don't need the other person as much. You can access the memory of their steadiness. You can borrow your own calm from the past. That's not weakness. That's training. That's how the nervous system rewires.
+What I lived, over and over: my nervous system learned safety through repeated experiences of connection. Each time someone stays steady with you, your system learns: This is what safety feels like. I can look for this. Over time, you don't need the other person as much. You can access the memory of their steadiness. You can borrow your own calm from the past. That's not weakness. That's training. That's how the nervous system rewires.
 
 ## How I Learned to Co-Regulate
 
@@ -62,7 +62,6 @@ CASE STUDY — From the Storm to the Fire
 Scene: CS-27 Connection
 Teaches: Co-regulation vs savior — steady presence, not rescue
 Memoir: Part VI Ch 19
-WRH: S24 Stable Contact
 26 Laws: #23 Need others
 Field line: "I needed a co-regulator, not a savior."
 Note: Example from author lived experience. Not required disclosure for participants.
