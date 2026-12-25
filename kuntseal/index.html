@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>KuntSeal &amp; KuntStanks — Concept Preview</title>
-<meta name="description" content="A ridiculous bathroom room spray concept. Concept only, not for sale. One honest anonymous question.">
+<meta name="description" content="A ridiculous bathroom room spray concept. Concept only, not for sale. One honest question, answered by email.">
 <style>
 *{box-sizing:border-box}body{margin:0;font-family:Georgia,serif;background:#10251c;color:#f4ecd8;line-height:1.6}
 .wrap{max-width:820px;margin:auto;padding:24px}header{text-align:center;padding:48px 16px 24px}
@@ -34,7 +34,7 @@ footer{text-align:center;padding:36px 16px;opacity:.85;font-size:.9rem}
 <p style="text-align:center"><label for="nm">Put a name on it: </label><input id="nm" maxlength="24" value="Darlene" aria-label="Name for the bottle"></p>
 <p id="preview" style="text-align:center;font-weight:bold;color:#ffd23f"></p><p id="roast" style="text-align:center;font-style:italic"></p>
 <p class="price">$19.95</p><p class="small">Proposed test price, plus shipping. Proposed 4 fl oz. For air only — never on skin. Product does not exist yet.</p>
-<a class="btn" href="#personalize">Put a name on it</a><a class="btn" href="#story">Read Chapter 1</a><a class="btn" href="#survey">Answer one question</a></header>
+<a class="btn" href="#personalize">Put a name on it</a><a class="btn" href="#story">Read Chapter 1</a><a class="btn" href="#survey">Vote by email</a></header>
 <div class="wrap">
 
 <section aria-label="The two products">
@@ -71,15 +71,15 @@ footer{text-align:center;padding:36px 16px;opacity:.85;font-size:.9rem}
 <p>That's when Cletus said the words that started all this: <strong>"That stank needs a seal on it."</strong></p>
 
 <div class="locked"><h3>🔒 Chapter 2: The night the porch light went out</h3>
-<p>Locked. Answer the one question below — that's your vote to unlock the rest of the story.</p></div>
+<p>Locked. Vote by email below — that's your vote to unlock the rest of the story.</p></div>
 
-<h2 id="survey">One honest question</h2>
-<p>If this were real — 4 oz room spray, $19.95 plus shipping — what would you do? Tap an answer. It opens a prefilled email; just hit send. No account, no signup, no payment. Anonymous as you want it to be.</p>
+<h2 id="survey">Email feedback — one honest question</h2>
+<p>If this were real — 4 oz room spray, $19.95 plus shipping — what would you do? Tap an answer to vote by email. It opens a prefilled email to Bret; just hit send. No account, no signup, no payment — but sending shows your email address, so Bret will see the email address you send from.</p>
 <p style="text-align:center">
-<button onclick="vote('I would buy KuntSeal at $19.95')">Buy KuntSeal</button>
-<button onclick="vote('I would buy KuntStanks at $19.95')">Buy KuntStanks</button>
-<button onclick="vote('I would buy a personalized one at $19.95')">Buy personalized</button>
-<button onclick="vote('Funny, but I would just laugh and move on')">Just laugh</button></p>
+<button onclick="vote('I would buy KuntSeal at $19.95')">Email: Buy KuntSeal</button>
+<button onclick="vote('I would buy KuntStanks at $19.95')">Email: Buy KuntStanks</button>
+<button onclick="vote('I would buy a personalized one at $19.95')">Email: Buy personalized</button>
+<button onclick="vote('Funny, but I would just laugh and move on')">Email: Just laugh</button></p>
 <p class="small" style="text-align:center">Gag gift or for yourself? Add a word in the email if you feel like it. Be honest — we can take it.</p>
 
 <h2>Straight answers</h2>
@@ -98,6 +98,6 @@ if(l1)l1.textContent=a;if(l2)l2.textContent=b;
 document.getElementById('preview').textContent=mode==='seal'?a:b;document.getElementById('roast').textContent=mode==='seal'?('For '+n+': some smells need a seal, not an apology.'):('Warning: '+n+' has been reported missing on live radio.');}
 function setMode(m){mode=m;render()}
 document.getElementById('nm').addEventListener('input',render);render();
-function vote(a){const s=encodeURIComponent('KuntSeal vote');const b=encodeURIComponent(a+'\n\n(Concept vote only. Unlock Chapter 2!)');
+function vote(a){const s=encodeURIComponent('KuntSeal vote');const b=encodeURIComponent(a+'\n\n(Concept email feedback only. Unlock Chapter 2!)');
 location.href='mailto:lingardaniel1@gmail.com?subject='+s+'&body='+b;}
 </script></body></html>
